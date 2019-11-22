@@ -22,7 +22,6 @@
 > sudo apt-get install odoo
 
 > systemctl start odoo
-> systemctl enable odoo
 
 **Step 5: Configure Odoo**
 > http://[your-vultr-instance-IP]:8069
